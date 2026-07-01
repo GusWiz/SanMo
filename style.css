@@ -1,36 +1,49 @@
 body { 
     margin: 0 0;
     padding: 0 0;
+    border: 3px solid rgb(137, 38, 55);
+    color: honeydew;
+    text-align: center;
+    text-shadow: 1px 1px 1px black;
 }
 #hero {
     background-image: url('assets/SanMarcosTexas.jpg');
     background-size: cover;
-    color: honeydew;
+    height: 300px;
     padding: 20px 50px;
     margin-left: auto;
     margin-right: auto;
-    text-align: center;
-    text-shadow: 1px 1px 1px black;
+    border-bottom: 10px solid rgb(137, 38, 55);
 }
 
 .attractions {
-    display: flex;
-    align-items: column;
+    display: box;
     border: 10px black;
+    margin: 0;
+    padding: 0 0; 
+}
+
+h1 {
+    margin: 0;
 }
 
 .Sewell {
     background-image: url('assets/Sewell\ Park.jpg');
     background-size: cover;
+    height: 300px;
+    margin: 0 0;
+    padding: 10px 0;
 }
 
 .Outlets {
     background-image: url('assets/san-marcos-premium-outlets.jpg');
     background-size: cover;
+    height: 300px;
 }
 
 .TXST {
     background-image: url('assets/LBJSC\ Alkek.jpg');
     background-size: cover;
+    height: 300px;
 }
 
