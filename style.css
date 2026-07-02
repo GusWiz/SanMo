@@ -1,7 +1,7 @@
 body { 
     margin: 0 0;
     padding: 0 0;
-    border: 3px solid rgb(137, 38, 55);
+    border: 3px solid #184e77;
     color: honeydew;
     text-align: center;
     text-shadow: 1px 1px 1px black;
@@ -13,7 +13,22 @@ body {
     padding: 20px 50px;
     margin-left: auto;
     margin-right: auto;
-    border-bottom: 10px solid rgb(137, 38, 55);
+    border-bottom: 10px solid #184e77;
+    position: relative;
+}
+
+.style-h1 {
+    margin-bottom: 160px;
+}
+
+.style-h2{
+    position: absolute;
+    text-align: center;
+    padding: 0;
+    font-size: 18px;
+    backdrop-filter: blur(2px); 
+    position: relative;
+    bottom: 0;
 }
 
 .attractions {
@@ -21,29 +36,46 @@ body {
     border: 10px black;
     margin: 0;
     padding: 0 0; 
+    border-bottom: 10px solid #184e77;
 }
 
-h1 {
+.Sewell, .Outlets, .TXST {
+    background-image: url(...);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 300px;
     margin: 0;
+    padding: 0;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .Sewell {
     background-image: url('assets/Sewell\ Park.jpg');
-    background-size: cover;
-    height: 300px;
-    margin: 0 0;
-    padding: 10px 0;
 }
 
 .Outlets {
     background-image: url('assets/san-marcos-premium-outlets.jpg');
-    background-size: cover;
-    height: 300px;
+}
+
+.Sewell, .Outlets {
+    border-bottom: 10px solid #184e77;
+}
+
+ul {
+    display: inline-block; /* Forces the list wrapper to shrink to the width of the longest text */
+    text-align: left;
+    margin: 0;
+}
+
+h1, h2, h3 {
+    margin: 0;
 }
 
 .TXST {
     background-image: url('assets/LBJSC\ Alkek.jpg');
-    background-size: cover;
-    height: 300px;
 }
 
