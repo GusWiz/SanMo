@@ -5,52 +5,34 @@ body {
     color: honeydew;
     text-align: center;
     text-shadow: 1px 1px 1px black;
+    min-width: 320px;
 }
-#hero {
+#hero, .Sewell, .Outlets, .TXST  {
     background-image: url('assets/SanMarcosTexas.jpg');
-    background-size: cover;
-    height: 300px;
-    padding: 20px 50px;
-    margin-left: auto;
-    margin-right: auto;
-    border-bottom: 10px solid #184e77;
-    position: relative;
-}
-
-.style-h1 {
-    margin-bottom: 160px;
-}
-
-.style-h2{
-    position: absolute;
-    text-align: center;
-    padding: 0;
-    font-size: 18px;
-    backdrop-filter: blur(2px); 
-    position: relative;
-    bottom: 0;
-}
-
-.attractions {
-    display: box;
-    border: 10px black;
-    margin: 0;
-    padding: 0 0; 
-    border-bottom: 10px solid #184e77;
-}
-
-.Sewell, .Outlets, .TXST {
-    background-image: url(...);
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
     height: 300px;
-    margin: 0;
-    padding: 0;
+    padding: 20px 0;
+    margin-left: auto;
+    margin-right: auto;
+    border-bottom: 10px solid #184e77;
     
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+}
+
+h1 {
+    display: inline-block;
+    width: fit-content;
+    font-size: 30px;
+    backdrop-filter: blur(2px);
+}
+.style-h2, .Sewell h2, .Outlets h2, .TXST h2 {
+    display: inline-block;
+    width: fit-content;
+    font-size: 18px;
+    backdrop-filter: blur(2px);
+    margin-top: 190px;
+    text-align: center;
 }
 
 .Sewell {
@@ -61,21 +43,38 @@ body {
     background-image: url('assets/san-marcos-premium-outlets.jpg');
 }
 
-.Sewell, .Outlets {
-    border-bottom: 10px solid #184e77;
+.TXST {
+    background-image: url('assets/LBJSC\ Alkek.jpg');
 }
 
-ul {
-    display: inline-block; /* Forces the list wrapper to shrink to the width of the longest text */
-    text-align: left;
-    margin: 0;
+
+.Outlet-ul {
+    display: inline-block;
+    width: fit-content;
+    font-size: 18px;
+    backdrop-filter: blur(2px);
+    text-align: center;
 }
 
 h1, h2, h3 {
+    margin: 0 auto;
+}
+
+ul {
     margin: 0;
 }
 
-.TXST {
-    background-image: url('assets/LBJSC\ Alkek.jpg');
+li {
+    position: relative;
+    padding-left: 1.5rem;
+    text-align: left; /* Keeps text left-aligned to the bullet */
+    list-style: none;
+}
+
+li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    color: honeydew;
 }
 
